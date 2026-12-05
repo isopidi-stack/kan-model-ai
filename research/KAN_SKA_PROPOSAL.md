@@ -1,6 +1,6 @@
 # KAN–SKA: low-rank information geometry (research proposal 01)
 
-AD VERITATEM. Owner idea checkpoint 2026-12-06. Status: PARKED_DESIGN_ONLY; no training, implementation, security certification or performance claim. Main 3PNN1 renderer is paused at Mug12: https://github.com/isopidi-stack/twistor-render-core2/blob/d4bf84561252b25a2c6ddc2678d6f49299c004e7/research/3PNN1/RESUME_MUG12.md . Return there after recording this proposal.
+AD VERITATEM. Owner idea checkpoint 2026-12-06. Status: PARKED_DESIGN_ONLY; no training, implementation, security certification or performance claim. Main 3PNN1 renderer is paused at Mug12: https://github.com/isopidi-stack/twistor-render-core2/blob/d4bf84561252b25a2c6ddc2678d6f49299c004e7/research/3PNN1/RESUME_MUG12.md . This was the historical pause checkpoint; the later [proposal 02](ENTROPY_CONSTRAINED_GEOMETRIC_INFERENCE.md) records the updated Mug13-complete / Mug14-next handoff. No renderer work is authorized by this KAN note.
 
 ## Inspiration and attribution
 Owner supplied Gemini's interpretation of Bouarfa Mahi / QUANTIOTA, "Knowledge finds its own path": https://www.youtube.com/watch?v=ibRGxFwmruI . Structured Knowledge Accumulation (SKA) terminology and reported entropy/density metric are attributed to the supplied account; the video was not accessible for independent transcript verification. We independently derive the metric below; no claim of novel theorem, equivalence to Penrose geometry or validated SKA implementation. The proposed entropy proxy h needs explicit operational definition, normalization and empirical calibration; do not assume the reported z dot dD expression is Shannon entropy. rho is a declared support/density score, not automatically a normalized probability density.
@@ -26,3 +26,8 @@ KAN learns smooth scalar fields/derivatives or proposals; SKA-inspired metric sc
 
 ## KAN-specific work package
 Source inspected at 39db4f26c4a0d7eca5ebd10d9724e346675d28af: kan_metacognition_core.py (blob 9b8b2883ec8bce47bf84c46ec927ee8dfbfdf00e), TwistorKANLayer.evaluate_edge_functions, project_to_cp4_twistor, forward; MetacognitiveObserverLoop.forward_with_visual_feedback and ProjectiveCP3MandelbrotEncoder.iterate_cp3_mandelbrot_orbit. tests/test_kan_metacognition_audit.py (blob 9476577ada37f701bdd98352a649fb420348f4f9) contains invariance, differentiable feedback, CP3 orbit checks. Preserve these as baseline; no tests run or source edits. First add future standalone two-output scalar metric head in flat real chart, explicit basis regularity and gradient/HVP API, no replacement of the current TwistorKANLayer until verified. Later explore geodesic trajectory as proposal for routing, not fixed-layer removal by fiat; compare goal-conditioned routing and fixed-layer baseline on same task and compute budget. Derive projective chart metric and connection before manifold tests. Cross-project: https://github.com/isopidi-stack/ai-vector-shield/blob/main/research/KAN_SKA_PROPOSAL.md .
+
+
+## Follow-up idea
+
+[Proposal 02 — entropy, truth constraints and geometric inference](ENTROPY_CONSTRAINED_GEOMETRIC_INFERENCE.md) distinguishes binary entropy calculus from a learning objective and formalizes query inference with evidence, constraints, observer bounds and abstention. Both proposals remain parked.

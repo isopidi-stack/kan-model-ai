@@ -4,6 +4,8 @@
 
 [Low-rank information geometry proposal](research/KAN_SKA_PROPOSAL.md): optional learned metric and geodesic proposals; exact flat-chart rank-two identity with explicit limits. Design only; no implementation, training, enforcement or certification change.
 
+[Entropy, truth constraints and geometric inference — proposal 02](research/ENTROPY_CONSTRAINED_GEOMETRIC_INFERENCE.md): binary entropy identity, confidence-versus-truth counterexamples, evidence-grounded query inference and future controlled Project KAN experiments.
+
 
 An analytical Kolmogorov-Arnold Network (KAN), trigonometry-free $\mathbb{CP}^3$ fractal feature encoder, and closed-loop visual telemetry suite built on projective spinor fibers, $\mathrm{erf}()$ radiative basis functions, and the 25-element $\Sigma_5$ freedom matrix.
 
