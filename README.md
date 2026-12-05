@@ -1,5 +1,10 @@
 ﻿# KAN Model AI (`kan-model-ai`)
 
+## Parked research proposal — KAN–SKA (2026-12-06)
+
+[Low-rank information geometry proposal](research/KAN_SKA_PROPOSAL.md): optional learned metric and geodesic proposals; exact flat-chart rank-two identity with explicit limits. Design only; no implementation, training, enforcement or certification change.
+
+
 An analytical Kolmogorov-Arnold Network (KAN), trigonometry-free $\mathbb{CP}^3$ fractal feature encoder, and closed-loop visual telemetry suite built on projective spinor fibers, $\mathrm{erf}()$ radiative basis functions, and the 25-element $\Sigma_5$ freedom matrix.
 
 ---
